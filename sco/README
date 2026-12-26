@@ -1,0 +1,12 @@
+Source of GNU sed 4.10 for SCO OpenServer 5 (Scoexpert:GSED)
+============================================================
+sed-4.10.tar.xz   https://ftp.gnu.org/gnu/sed/sed-4.10.tar.xz
+sco/                     the answers for configure
+
+How it was built: cross-compiled on Linux with GCC 13 for i686 SCO OpenServer 5.
+1. Unpack the source.
+2. CONFIG_SITE=<path>/sco/configure.answers ./configure --host=i686-pc-sco3.2v5
+     --disable-nls
+3. make, then strip --strip-debug the program. It is installed as gsed.
+
+GNU sed is under the GNU GPL version 3.
